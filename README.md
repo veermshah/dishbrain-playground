@@ -7,7 +7,7 @@
 
 [Watch the 23-second demo](media/demo.mp4)
 
-**Live demo: https://veermickey.com/dishbrain-playground/**
+**Live demo: https://www.veermshah.com/dishbrain-playground/**
 
 A simulated culture of 1000 spiking neurons sits on a virtual 8×8 electrode array and plays Pong in the
 browser. I built it to poke at one question from the DishBrain paper: does the _kind_ of feedback a
